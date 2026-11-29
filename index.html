@@ -1916,6 +1916,7 @@ button.engine-tag:hover .tag-go{color:var(--accent);transform:translateX(3px)}
   border:0 !important;
 }
 .ai-exec-summary{
+  display:none !important;
   max-width:1160px;
   margin:28px auto 34px;
   padding:24px 28px;
@@ -1923,6 +1924,9 @@ button.engine-tag:hover .tag-go{color:var(--accent);transform:translateX(3px)}
   border:1px solid var(--accent-line);
   border-radius:14px;
   position:relative;
+}
+.dev-link-llms{
+  display:none !important;
 }
 .ai-exec-head{
   display:flex;
@@ -2369,7 +2373,7 @@ button.engine-tag:hover .tag-go{color:var(--accent);transform:translateX(3px)}
     </div>
 
     <!-- EXECUTIVE SUMMARY (AI-READY BIO SNIPPET & SEMANTIC DESCRIPTION LIST) -->
-    <section class="ai-exec-summary" aria-label="Executive Summary and Verified Identity">
+    <section class="ai-exec-summary" aria-label="Executive Summary and Verified Identity" hidden aria-hidden="true">
       <div class="ai-exec-head">
         <span class="ai-exec-kicker"><i class="fas fa-microchip"></i> <span data-i18n="exec_summary_kicker">// Executive Summary • AI-Ready Profile Snippet</span></span>
         <a href="llms.txt" target="_blank" rel="noopener" class="ai-exec-llms-link" title="Read Machine-Readable Markdown Summary (/llms.txt)">
@@ -6061,7 +6065,7 @@ start.bat</pre>
           <a href="mailto:zoziazimi@gmail.com" class="dev-link-btn">
             <i class="fas fa-envelope"></i> zoziazimi@gmail.com
           </a>
-          <a href="llms.txt" target="_blank" rel="noopener" class="dev-link-btn">
+          <a href="llms.txt" target="_blank" rel="noopener" class="dev-link-btn dev-link-llms" hidden aria-hidden="true">
             <i class="fas fa-robot"></i> AI Summary: /llms.txt
           </a>
         </div>
